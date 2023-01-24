@@ -38,7 +38,7 @@ This scenario is common.  From the FIRST Storefront, many new teams received a T
 
 <p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/030-motors.png]]</p>
 
-Perhaps you already tried to use the TorqueNADO cable for your NeveRest motor.  You plugged the white connector (JST-XHP-4) into the NeveRest, and the black connector into the short TorqueNADO adapter cable (plugged into the REV Hub).  The connectors do fit, but... NOPE!  There's no signal from the encoder.
+Perhaps you already tried to use the TorqueNADO cable for your NeveRest motor.  The connectors do fit, but... NOPE!  There's no signal from the encoder.
 
 You may have also tried to use the REV level shifter with its REV sensor cable.  Same result.
 
@@ -46,7 +46,7 @@ Why no signal?   Examine the pin arrangement, or **pinout**, of each motor:
 
 <p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/050-pinouts-50.png]]</p>
 
-You can see the **middle two pins are reversed**.  This is true for all TorqueNADO motors (left image above) and all NeveRest motors (right image above).
+You can see the **middle two encoder pins are reversed**.  This is true for all TorqueNADO motors (left image above) and all NeveRest motors (right image above).
 
 So, you want to swap two wires in the TorqueNADO cable.  Here you'll do this at the rectangular black connector end (easier than the white connector end).
 
