@@ -36,7 +36,7 @@ Need something **right now**?  If you have an encoder cable for the Tetrix Torqu
 
 This scenario is common.  From the FIRST Storefront, many new teams received a Tetrix FTC Competition Set including four TorqueNADO 60:1 motors.  Their encoder cables have two parts: a long cable with 2 grey wires (of 4), and a short adapter cable.
 
-<p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/030-motors.png]]</p>
+<p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/030-motors-arrows.png]]</p>
 
 Perhaps you already tried to use the TorqueNADO cable for your NeveRest motor.  The connectors do fit, but... NOPE!  There's no signal from the encoder.
 
@@ -52,7 +52,7 @@ So, you want to swap two wires in the TorqueNADO cable.  Here you'll do this at 
 
 Should you swap the middle two wires at that black connector end?
 
-**NO!**  Watch out for the red wire, which crosses under (see below).  Now the "middle two wires" (green arrows below) aren't in the middle -- they are the **top two wires** (blue arrows below).
+**NO!**  Watch out for the red wire, which crosses under (see below).  Now the "middle two wires" (green arrows below) are **not** in the middle -- they are the **top two wires** (blue arrows below).
 
 <p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/070-middle-2-wires.png]]</p>
 
@@ -138,9 +138,15 @@ Label this cable as "NeveRest Only" or "NR ONLY", so it's never used for TorqueN
 
 <i>This process is reversible, if done carefully -- but not many times!</i>
 
-This black connector then plugs in (as before) to the same short adapter cable that came with the TorqueNADO motor.  That adapter connects to the REV Hub's encoder port.
+This black connector then plugs in (as before) to the same short adapter cable that came with the TorqueNADO motor.
 
-This emergency cable could also be used with the **REV level shifter**, if desired.  Essentially, this cable is now the equivalent of the AndyMark [**am-2992**](https://www.andymark.com/products/hall-effect-encoder-cable-with-4-pin-connector) -- with 'incorrect' colors.
+Line up **only the red wires** to each other.  The other colors won't match.
+
+Shown below, that adapter connects to the REV Hub's encoder port.
+
+<p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/200-short-adapter.png]]</p>
+
+Your emergency cable could also be used with the **REV level shifter**, if desired.  Essentially, this cable is now the equivalent of the AndyMark [**am-2992**](https://www.andymark.com/products/hall-effect-encoder-cable-with-4-pin-connector) -- with 'incorrect' colors.
 
 <i>Yes, the short TorqueNADO adapter cable is 'wire-equivalent' to the REV level shifter with its REV sensor cable.  The TorqueNADO adapter powers the encoder at the REV Hub's native **3.3V**, while the REV level shifter provides **5V** to the encoder.   Again, both work.</i>
 
