@@ -28,7 +28,7 @@ Certainly you should immediately order a new cable from AndyMark.
 
 <p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/025-Andymark-cables.png]]</p>
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#Encoder-Cable-Conversion]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#encoder-cable-conversion]]</i><p>
 
 ## Encoder Cable Differences
 
@@ -64,7 +64,7 @@ Separate the black wire from both grey wires on either side, for about 1 inch be
 
 This gives some slack wire for the next steps.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#Encoder-Cable-Conversion]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#encoder-cable-conversion]]</i><p>
 
 ## Remove Black Wire
 
@@ -86,7 +86,7 @@ Remove the black wire completely.
 
 <p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/110_remove-black-20.png]]</p>
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#Encoder-Cable-Conversion]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#encoder-cable-conversion]]</i><p>
 
 ## Remove Grey Wire
 
@@ -100,7 +100,7 @@ Now repeat these steps for the grey wire at the outer/top edge.
 
 If the plastic flaps are deformed upwards, press them down to be flat again.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#Encoder-Cable-Conversion]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#encoder-cable-conversion]]</i><p>
 
 ## Insert Grey Wire
 
@@ -114,7 +114,7 @@ Push it all the way in, and press down again on the plastic flap as needed to ca
 
 <p align="center">[[https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki/images/160-grey-installed-20.png]]</p>
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#Encoder-Cable-Conversion]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#encoder-cable-conversion]]</i><p>
 
 ## Insert Black Wire
 
@@ -128,7 +128,7 @@ Repeat these steps for the black wire, in the outer/top slot.
 
 <i>Save that push-pin, it can fix loose XT30 power connectors on your REV Control Hub and Expansion Hub.  But that's another story...</i>
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#Encoder-Cable-Conversion]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#encoder-cable-conversion]]</i><p>
 
 ## Label and Use Cable
 
@@ -152,7 +152,7 @@ Your emergency cable could also be used with the **REV level shifter**, if desir
 
 In either case, you can now use this emergency NeveRest encoder cable until your AndyMark order arrives.  Good luck this season!
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#Encoder-Cable-Conversion]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Encoder-Cable-Conversion/wiki#encoder-cable-conversion]]</i><p>
 
 ================
 
